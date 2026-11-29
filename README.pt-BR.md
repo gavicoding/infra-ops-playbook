@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="infra-ops-playbook · Verde Terminal cover" width="100%" />
+</p>
+
 [🇺🇸 English](README.md) | **🇧🇷 Português**
 
 # 🛠️ infra-ops-playbook: manual de operação de infraestrutura
